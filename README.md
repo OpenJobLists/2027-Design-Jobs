@@ -1,7 +1,7 @@
 # 2027 US Product Design, UX & Creative Jobs
 
 <p align="center">
-  <img src="https://img.shields.io/badge/113%20US%20Jobs-2563EB?style=for-the-badge" alt="113 US Jobs">
+  <img src="https://img.shields.io/badge/117%20US%20Jobs-2563EB?style=for-the-badge" alt="117 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Design-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-Design-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,14 +11,14 @@
   </a>
 </p>
 
-Daily updated list of US Product Designer, UX/UI, UX Research, and Brand Design openings with direct company links. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of US Product Designer, UX/UI, UX Research, and Brand Design openings with direct company links. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (113 active: [Featured Design Employers](#featured-employers), [All Companies](#all-companies))
+- [All US Openings](README.md) (117 active: [Featured Design Employers](#featured-employers), [All Companies](#all-companies))
 - [Internships](INTERNSHIPS.md) (0 active)
-- [New Grad & Entry-Level](NEW_GRAD.md) (1 active)
-- [Remote (US)](REMOTE.md) (10 active)
+- [New Grad & Entry-Level](NEW_GRAD.md) (2 active)
+- [Remote (US)](REMOTE.md) (11 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
 - [Structured JSON Feed](data/jobs.json)
 
@@ -78,6 +78,7 @@ Daily updated list of US Product Designer, UX/UI, UX Research, and Brand Design 
 | <strong>Greenlight</strong> | Senior Product Designer | Remote (Atlanta, GA) | - | <a href="https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 20d |
 | <strong>Jerry.ai</strong> | Creative Director, Growth | Chicago, IL +4 (Remote) | $180k–$210k | <a href="https://jobs.ashbyhq.com/Jerry.ai/325f6bef-5cd9-4786-b27f-0aae12d07b32/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Clera</strong> | Founding Product Designer | San Francisco, CA | $150k–$250k | <a href="https://jobs.ashbyhq.com/Clera/ba583aa3-aad9-4878-b25d-799b673f5b2d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 24d |
+| <strong>Adonis</strong> | Senior Product Designer | New York, NY | $180k–$200k | <a href="https://jobs.ashbyhq.com/adonis/18861582-2fd8-4efa-ab98-ce9e73ed4785/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Harvey</strong> | Director, Product Design | New York, NY | $260k–$338k | <a href="https://jobs.ashbyhq.com/harvey/0fee5b72-c326-40ad-b33e-24521cb3aabe/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <strong>Harvey</strong> | Director, Product Design | San Francisco, CA | $260k–$338k | <a href="https://jobs.ashbyhq.com/harvey/9a1e4202-5a40-4e92-8689-d4bfd92483c8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <strong>Handshake</strong> | Staff Product Designer, Autonomous Recruiting | San Francisco, CA | $225k–$250k | <a href="https://jobs.ashbyhq.com/handshake/cfce596f-d7be-4703-bcbe-6d8c94643dc3/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
@@ -93,11 +94,12 @@ Daily updated list of US Product Designer, UX/UI, UX Research, and Brand Design 
 | <strong>Eragon</strong> | Member of Design Staff - Creative Director | San Francisco, CA | $150k–$225k | <a href="https://jobs.ashbyhq.com/Eragon/e5ac1e53-6974-44e4-8adf-d7e2061efb04/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 44d |
 | <strong>Commure</strong> | Senior Product Designer | Mountain View, CA | $170k–$198k | <a href="https://jobs.ashbyhq.com/Commure/8134d3bd-9fcc-452a-96ed-4890a2de2e65/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
 | <strong>Ibotta</strong> | Product Designer | Denver, CO | - | <a href="https://jobs.ashbyhq.com/ibotta/b6831c45-bfb8-4efd-8b52-fbc805f11013/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
-| <strong>Parspec</strong> | Senior Product Designer | San Mateo, CA | - | <a href="https://jobs.ashbyhq.com/parspec/182952d5-7219-4077-8ffb-b0ac88f157b2/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
 | <strong>Ibotta</strong> | Principal Designer, Design Systems | Denver, CO | - | <a href="https://jobs.ashbyhq.com/ibotta/1aa6b850-6d99-497b-95af-fc7cc8bf2a4e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
 | <strong>Ibotta</strong> | Senior Content Designer, Conversational AI | Denver, CO | - | <a href="https://jobs.ashbyhq.com/ibotta/53e485fb-f8a3-4326-85c9-a0b0700884aa/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
+| <strong>Parspec</strong> | Senior Product Designer | San Mateo, CA | - | <a href="https://jobs.ashbyhq.com/parspec/182952d5-7219-4077-8ffb-b0ac88f157b2/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
 | <a href="https://ziphq.com"><strong>Zip</strong></a> | Product Designer, Contract Orchestration | San Francisco, CA | $160k–$200k | <a href="https://jobs.ashbyhq.com/zip/b138aa15-0197-4da3-bd86-b6636285d935/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
 | <strong>Coder</strong> | Senior Product Designer | United States (Remote) | $140k–$205k | <a href="https://jobs.ashbyhq.com/coder/70d874fd-974b-4e27-a48c-07862c491a70/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 48d |
+| <strong>Questanalytics</strong> | SaaS Product Designer | United States | - | <a href="https://jobs.lever.co/questanalytics/e94e5c73-7972-40d3-8b60-6eb0fba05f31"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 48d |
 | <strong>Constellation Software, Inc.</strong> | Brand & Motion Designer | New York, NY | - | <a href="https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4728772006"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
 | <strong>Gallatin</strong> | Senior Brand Designer | El Segundo, CA +2 | $168k–$199k | <a href="https://jobs.ashbyhq.com/gallatin/58acb88c-c2ee-45ea-b7fc-c893f5db7668/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
 | <strong>Joinpogo</strong> | Motion Designer & Video Editor | United States (Remote) | $110k–$130k | <a href="https://jobs.ashbyhq.com/joinpogo/982d8b87-316d-437c-92f3-6ae4bf7740b9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
@@ -130,6 +132,7 @@ Daily updated list of US Product Designer, UX/UI, UX Research, and Brand Design 
 | <strong>Embedding Vc</strong> | Senior Product Designer | Palo Alto, CA | - | <a href="https://jobs.ashbyhq.com/embedding-vc/f18757a7-5a96-4c09-92db-5847c2cba61e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 69d |
 | <strong>Archy</strong> | Senior Product Designer | United States (Remote) | $150k–$175k | <a href="https://jobs.ashbyhq.com/Archy/2b158f2e-5202-4cea-a07e-e97e0df4a801/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 70d |
 | <strong>Commure</strong> | Staff Product Designer | Mountain View, CA | $209k–$236k | <a href="https://jobs.ashbyhq.com/Commure/8082621e-ac9c-4391-a24e-466b55751f84/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 71d |
+| <strong>Neighbor</strong> | UX Designer (Junior, Mid and Senior Level Opportunities Available) | Lehi, UT | - | <a href="https://jobs.lever.co/neighbor/0675efab-252a-49ea-931c-664bf9e49b7f"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 74d |
 | <strong>Abby Care</strong> | Product Designer | San Francisco, CA | $130k–$165k | <a href="https://jobs.ashbyhq.com/abby-care/45e4e621-488e-4f0f-ac2b-ac11e600b436/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Abby Care</strong> | Senior Product Designer | San Francisco, CA | $150k–$190k | <a href="https://jobs.ashbyhq.com/abby-care/df74d05d-108c-4d17-a104-60f62f96c20e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Mudflap</strong> | Senior Product Designer, Mobile | Palo Alto, CA | $194k–$215k | <a href="https://jobs.ashbyhq.com/mudflap/461c0b44-dfda-4f70-a768-75b21e39cc95/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
@@ -141,6 +144,7 @@ Daily updated list of US Product Designer, UX/UI, UX Research, and Brand Design 
 | <strong>Marianaminerals</strong> | Plant Design Manager | Houston, TX +1 | $140k–$190k | <a href="https://jobs.ashbyhq.com/marianaminerals/8b9d4ce1-0a8f-470d-b4b9-7e15846f41d4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 77d |
 | <strong>Hadrian Automation</strong> | Senior Product Designer | Los Angeles, CA +1 | $240k–$300k | <a href="https://jobs.ashbyhq.com/hadrian-automation/a65f2b6b-0a0a-4fab-b74c-3badd933686d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 81d |
 | <strong>Mirage</strong> | Product Designer (7+ YOE) | New York, NY | $175k–$275k | <a href="https://jobs.ashbyhq.com/mirage/3dda30fd-4460-46ec-89ce-64b9dcd7a693/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 83d |
+| <strong>Njstateofficeofinnovation</strong> | Senior Product Designer (InnovateNJ) | Trenton, NJ (Remote) | - | <a href="https://jobs.lever.co/NJStateOfficeofInnovation/8e03a679-9488-4d52-9f6f-ad33a4b431c6"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 84d |
 | <strong>Greenlitecareers</strong> | Senior Product Designer | New York, NY | - | <a href="https://jobs.ashbyhq.com/greenlitecareers/911a2929-9829-4001-b61e-786e9c8ed8cb/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
 | <strong>Ibotta</strong> | Creative Director | Denver, CO | - | <a href="https://jobs.ashbyhq.com/ibotta/747f169e-f141-422c-bdea-5a47eead399d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
 | <strong>Parallel</strong> | Brand Designer | San Francisco, CA +1 | $160k–$240k | <a href="https://jobs.ashbyhq.com/parallel/68ea39b6-1ef1-4d97-82f5-b931c379a216/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 86d |
