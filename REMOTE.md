@@ -1,14 +1,14 @@
 # 2027 US Product Design, UX & Creative Jobs: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/10%20US%20Jobs-2563EB?style=for-the-badge" alt="10 US Jobs">
+  <img src="https://img.shields.io/badge/11%20US%20Jobs-2563EB?style=for-the-badge" alt="11 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Design-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Design-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Product Design, UX & Creative Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Product Design, UX & Creative Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -25,5 +25,6 @@
 | <strong>Fluidstack</strong> | Design Manager | Austin, TX +3 (Remote) | $208k–$263k | <a href="https://jobs.ashbyhq.com/fluidstack/f6edfeee-b79b-49ec-b30f-6fa6edb83582/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
 | <strong>Archy</strong> | Senior Product Designer | United States (Remote) | $150k–$175k | <a href="https://jobs.ashbyhq.com/Archy/2b158f2e-5202-4cea-a07e-e97e0df4a801/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 70d |
 | <strong>Ambrook</strong> | Brand Designer | New York, NY +2 (Remote) | $125k–$195k | <a href="https://jobs.ashbyhq.com/ambrook/9a7f692d-d298-465d-bc84-b902bbe981b4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 77d |
+| <strong>Njstateofficeofinnovation</strong> | Senior Product Designer (InnovateNJ) | Trenton, NJ (Remote) | - | <a href="https://jobs.lever.co/NJStateOfficeofInnovation/8e03a679-9488-4d52-9f6f-ad33a4b431c6"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 84d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | Principal Product Designer, Design Systems Lead | New York, NY +1 (Remote) | $280k–$385k | <a href="https://jobs.ashbyhq.com/ramp/baa94095-c976-46d0-8d18-25a951950714/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 91d |
 | <a href="https://www.perplexity.ai"><strong>Perplexity</strong></a> | Motion Designer | New York, NY +2 (Remote) | $180k–$210k | <a href="https://jobs.ashbyhq.com/Perplexity/39d520eb-6b81-4b61-8b23-5efcdac4cad9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 119d |
